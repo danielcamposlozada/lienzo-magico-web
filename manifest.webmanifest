@@ -1,0 +1,17 @@
+{
+  "name": "Lienzo Mágico",
+  "short_name": "Lienzo Mágico",
+  "description": "Pintar y hacer música. Para niños de 2 a 5 años.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#EEE6D4",
+  "theme_color": "#EEE6D4",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
