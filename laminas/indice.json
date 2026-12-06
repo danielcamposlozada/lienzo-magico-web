@@ -1,0 +1,1112 @@
+[
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "gato.svg",
+    "categoria" : "animales",
+    "id" : "gato",
+    "movimiento" : "saltar",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "perro.svg",
+    "categoria" : "animales",
+    "id" : "perro",
+    "movimiento" : "saltar",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "pez.svg",
+    "categoria" : "animales",
+    "id" : "pez",
+    "movimiento" : "nadar",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "leon.svg",
+    "categoria" : "animales",
+    "id" : "leon",
+    "movimiento" : "saltar",
+    "principales" : 5,
+    "zonas" : 5
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "tortuga.svg",
+    "categoria" : "animales",
+    "id" : "tortuga",
+    "movimiento" : "nadar",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "elefante.svg",
+    "categoria" : "animales",
+    "id" : "elefante",
+    "movimiento" : "pisar",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "buho.svg",
+    "categoria" : "animales",
+    "id" : "buho",
+    "movimiento" : "volar",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "jirafa.svg",
+    "categoria" : "animales",
+    "id" : "jirafa",
+    "movimiento" : "saltar",
+    "principales" : 12,
+    "zonas" : 12
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "mariposa.svg",
+    "categoria" : "animales",
+    "id" : "mariposa",
+    "movimiento" : "volar",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "abeja.svg",
+    "categoria" : "animales",
+    "id" : "abeja",
+    "movimiento" : "volar",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "ballena.svg",
+    "categoria" : "animales",
+    "id" : "ballena",
+    "movimiento" : "nadar",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "iguana.svg",
+    "categoria" : "animales",
+    "id" : "iguana",
+    "movimiento" : "saltar",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "koala.svg",
+    "categoria" : "animales",
+    "id" : "koala",
+    "movimiento" : "saltar",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "nandu.svg",
+    "categoria" : "animales",
+    "id" : "nandu",
+    "movimiento" : "saltar",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "oso.svg",
+    "categoria" : "animales",
+    "id" : "oso",
+    "movimiento" : "saltar",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "raton.svg",
+    "categoria" : "animales",
+    "id" : "raton",
+    "movimiento" : "saltar",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "vaca.svg",
+    "categoria" : "animales",
+    "id" : "vaca",
+    "movimiento" : "saltar",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "camello.svg",
+    "categoria" : "animales",
+    "id" : "camello",
+    "movimiento" : "saltar",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "hipopotamo.svg",
+    "categoria" : "animales",
+    "id" : "hipopotamo",
+    "movimiento" : "pisar",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "cebra.svg",
+    "categoria" : "animales",
+    "id" : "cebra",
+    "movimiento" : "saltar",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "pavo-real.svg",
+    "categoria" : "animales",
+    "id" : "pavo-real",
+    "movimiento" : "saltar",
+    "principales" : 13,
+    "zonas" : 13
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "leopardo.svg",
+    "categoria" : "animales",
+    "id" : "leopardo",
+    "movimiento" : "saltar",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "caballo.svg",
+    "categoria" : "animales",
+    "id" : "caballo",
+    "movimiento" : "saltar",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "mono.svg",
+    "categoria" : "animales",
+    "id" : "mono",
+    "movimiento" : "saltar",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "medusa.svg",
+    "categoria" : "animales",
+    "id" : "medusa",
+    "movimiento" : "nadar",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "cerdo.svg",
+    "categoria" : "animales",
+    "id" : "cerdo",
+    "movimiento" : "saltar",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "zorro.svg",
+    "categoria" : "animales",
+    "id" : "zorro",
+    "movimiento" : "saltar",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "oveja.svg",
+    "categoria" : "animales",
+    "id" : "oveja",
+    "movimiento" : "saltar",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "rana.svg",
+    "categoria" : "animales",
+    "id" : "rana",
+    "movimiento" : "saltar",
+    "principales" : 11,
+    "zonas" : 11
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "brontosaurio.svg",
+    "categoria" : "dinosaurios",
+    "id" : "brontosaurio",
+    "movimiento" : "pisar",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "trex.svg",
+    "categoria" : "dinosaurios",
+    "id" : "trex",
+    "movimiento" : "pisar",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "estegosaurio.svg",
+    "categoria" : "dinosaurios",
+    "id" : "estegosaurio",
+    "movimiento" : "pisar",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "triceratops.svg",
+    "categoria" : "dinosaurios",
+    "id" : "triceratops",
+    "movimiento" : "pisar",
+    "principales" : 11,
+    "zonas" : 11
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "pterodactilo.svg",
+    "categoria" : "dinosaurios",
+    "id" : "pterodactilo",
+    "movimiento" : "volar",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "huevo.svg",
+    "categoria" : "dinosaurios",
+    "id" : "huevo",
+    "movimiento" : "latir",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "anquilosaurio.svg",
+    "categoria" : "dinosaurios",
+    "id" : "anquilosaurio",
+    "movimiento" : "pisar",
+    "principales" : 16,
+    "zonas" : 16
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "parasaurolofo.svg",
+    "categoria" : "dinosaurios",
+    "id" : "parasaurolofo",
+    "movimiento" : "pisar",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "espinosaurio.svg",
+    "categoria" : "dinosaurios",
+    "id" : "espinosaurio",
+    "movimiento" : "pisar",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "plesiosaurio.svg",
+    "categoria" : "dinosaurios",
+    "id" : "plesiosaurio",
+    "movimiento" : "nadar",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "paquicefalosaurio.svg",
+    "categoria" : "dinosaurios",
+    "id" : "paquicefalosaurio",
+    "movimiento" : "pisar",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "velocirraptor.svg",
+    "categoria" : "dinosaurios",
+    "id" : "velocirraptor",
+    "movimiento" : "pisar",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "sol.svg",
+    "categoria" : "naturaleza",
+    "id" : "sol",
+    "movimiento" : "girar",
+    "principales" : 11,
+    "zonas" : 11
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "arbol.svg",
+    "categoria" : "naturaleza",
+    "id" : "arbol",
+    "movimiento" : "mecer",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "flor.svg",
+    "categoria" : "naturaleza",
+    "id" : "flor",
+    "movimiento" : "mecer",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "arcoiris.svg",
+    "categoria" : "naturaleza",
+    "id" : "arcoiris",
+    "movimiento" : "mecer",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "luna.svg",
+    "categoria" : "naturaleza",
+    "id" : "luna",
+    "movimiento" : "latir",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "nube.svg",
+    "categoria" : "naturaleza",
+    "id" : "nube",
+    "movimiento" : "nadar",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "zanahoria.svg",
+    "categoria" : "naturaleza",
+    "id" : "zanahoria",
+    "movimiento" : "mecer",
+    "principales" : 4,
+    "zonas" : 4
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "nido.svg",
+    "categoria" : "naturaleza",
+    "id" : "nido",
+    "movimiento" : "mecer",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "volcan.svg",
+    "categoria" : "naturaleza",
+    "id" : "volcan",
+    "movimiento" : "pisar",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "maiz.svg",
+    "categoria" : "naturaleza",
+    "id" : "maiz",
+    "movimiento" : "mecer",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "uvas.svg",
+    "categoria" : "frutas",
+    "id" : "uvas",
+    "movimiento" : "latir",
+    "principales" : 12,
+    "zonas" : 12
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "banana.svg",
+    "categoria" : "frutas",
+    "id" : "banana",
+    "movimiento" : "latir",
+    "principales" : 3,
+    "zonas" : 3
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "limon.svg",
+    "categoria" : "frutas",
+    "id" : "limon",
+    "movimiento" : "latir",
+    "principales" : 4,
+    "zonas" : 4
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "manzana.svg",
+    "categoria" : "frutas",
+    "id" : "manzana",
+    "movimiento" : "latir",
+    "principales" : 4,
+    "zonas" : 4
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "granada.svg",
+    "categoria" : "frutas",
+    "id" : "granada",
+    "movimiento" : "latir",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "fresa.svg",
+    "categoria" : "frutas",
+    "id" : "fresa",
+    "movimiento" : "latir",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "naranja.svg",
+    "categoria" : "frutas",
+    "id" : "naranja",
+    "movimiento" : "latir",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "sandia.svg",
+    "categoria" : "frutas",
+    "id" : "sandia",
+    "movimiento" : "latir",
+    "principales" : 3,
+    "zonas" : 3
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "pera.svg",
+    "categoria" : "frutas",
+    "id" : "pera",
+    "movimiento" : "latir",
+    "principales" : 4,
+    "zonas" : 4
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "cerezas.svg",
+    "categoria" : "frutas",
+    "id" : "cerezas",
+    "movimiento" : "latir",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "pina.svg",
+    "categoria" : "frutas",
+    "id" : "pina",
+    "movimiento" : "latir",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "kiwi.svg",
+    "categoria" : "frutas",
+    "id" : "kiwi",
+    "movimiento" : "latir",
+    "principales" : 3,
+    "zonas" : 3
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "casa.svg",
+    "categoria" : "cosas",
+    "id" : "casa",
+    "movimiento" : "mecer",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "coche.svg",
+    "categoria" : "cosas",
+    "id" : "coche",
+    "movimiento" : "rodar",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "tren.svg",
+    "categoria" : "cosas",
+    "id" : "tren",
+    "movimiento" : "rodar",
+    "principales" : 14,
+    "zonas" : 14
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "cohete.svg",
+    "categoria" : "cosas",
+    "id" : "cohete",
+    "movimiento" : "despegar",
+    "principales" : 12,
+    "zonas" : 12
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "barco.svg",
+    "categoria" : "cosas",
+    "id" : "barco",
+    "movimiento" : "nadar",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "helado.svg",
+    "categoria" : "cosas",
+    "id" : "helado",
+    "movimiento" : "mecer",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "tres-formas.svg",
+    "categoria" : "cosas",
+    "id" : "tres-formas",
+    "movimiento" : "mecer",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "queso.svg",
+    "categoria" : "cosas",
+    "id" : "queso",
+    "movimiento" : "mecer",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "wafle.svg",
+    "categoria" : "cosas",
+    "id" : "wafle",
+    "movimiento" : "mecer",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "xilofono.svg",
+    "categoria" : "cosas",
+    "id" : "xilofono",
+    "movimiento" : "mecer",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "yoyo.svg",
+    "categoria" : "cosas",
+    "id" : "yoyo",
+    "movimiento" : "girar",
+    "principales" : 4,
+    "zonas" : 4
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "avion.svg",
+    "categoria" : "cosas",
+    "id" : "avion",
+    "movimiento" : "volar",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "reina.svg",
+    "categoria" : "cosas",
+    "id" : "reina",
+    "movimiento" : "mecer",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "paraguas.svg",
+    "categoria" : "cosas",
+    "id" : "paraguas",
+    "movimiento" : "mecer",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "rey.svg",
+    "categoria" : "cosas",
+    "id" : "rey",
+    "movimiento" : "mecer",
+    "principales" : 12,
+    "zonas" : 12
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "tambor.svg",
+    "categoria" : "cosas",
+    "id" : "tambor",
+    "movimiento" : "pisar",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "sobre.svg",
+    "categoria" : "cosas",
+    "id" : "sobre",
+    "movimiento" : "mecer",
+    "principales" : 5,
+    "zonas" : 5
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "januquia.svg",
+    "categoria" : "fiestas",
+    "id" : "januquia",
+    "movimiento" : "mecer",
+    "principales" : 11,
+    "zonas" : 11
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "sevivon.svg",
+    "categoria" : "fiestas",
+    "id" : "sevivon",
+    "movimiento" : "girar",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "sufgania.svg",
+    "categoria" : "fiestas",
+    "id" : "sufgania",
+    "movimiento" : "girar",
+    "principales" : 5,
+    "zonas" : 5
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "monedas.svg",
+    "categoria" : "fiestas",
+    "id" : "monedas",
+    "movimiento" : "girar",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "mascara.svg",
+    "categoria" : "fiestas",
+    "id" : "mascara",
+    "movimiento" : "colgar",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "matraca.svg",
+    "categoria" : "fiestas",
+    "id" : "matraca",
+    "movimiento" : "mecer",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "oznei-haman.svg",
+    "categoria" : "fiestas",
+    "id" : "oznei-haman",
+    "movimiento" : "mecer",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "matza.svg",
+    "categoria" : "fiestas",
+    "id" : "matza",
+    "movimiento" : "mecer",
+    "principales" : 11,
+    "zonas" : 11
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "copa.svg",
+    "categoria" : "fiestas",
+    "id" : "copa",
+    "movimiento" : "mecer",
+    "principales" : 5,
+    "zonas" : 5
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "manzana-miel.svg",
+    "categoria" : "fiestas",
+    "id" : "manzana-miel",
+    "movimiento" : "mecer",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "shofar.svg",
+    "categoria" : "fiestas",
+    "id" : "shofar",
+    "movimiento" : "mecer",
+    "principales" : 5,
+    "zonas" : 5
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "velas-shabat.svg",
+    "categoria" : "fiestas",
+    "id" : "velas-shabat",
+    "movimiento" : "mecer",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "jala.svg",
+    "categoria" : "fiestas",
+    "id" : "jala",
+    "movimiento" : "mecer",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "arbol-navidad.svg",
+    "categoria" : "fiestas",
+    "id" : "arbol-navidad",
+    "movimiento" : "mecer",
+    "principales" : 12,
+    "zonas" : 12
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "papa-noel.svg",
+    "categoria" : "fiestas",
+    "id" : "papa-noel",
+    "movimiento" : "mecer",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "reno.svg",
+    "categoria" : "fiestas",
+    "id" : "reno",
+    "movimiento" : "mecer",
+    "principales" : 9,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "campana.svg",
+    "categoria" : "fiestas",
+    "id" : "campana",
+    "movimiento" : "colgar",
+    "principales" : 8,
+    "zonas" : 8
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "calabaza.svg",
+    "categoria" : "fiestas",
+    "id" : "calabaza",
+    "movimiento" : "latir",
+    "principales" : 10,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "fantasma.svg",
+    "categoria" : "fiestas",
+    "id" : "fantasma",
+    "movimiento" : "nadar",
+    "principales" : 5,
+    "zonas" : 5
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "murcielago.svg",
+    "categoria" : "fiestas",
+    "id" : "murcielago",
+    "movimiento" : "volar",
+    "principales" : 7,
+    "zonas" : 7
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "torta.svg",
+    "categoria" : "fiestas",
+    "id" : "torta",
+    "movimiento" : "mecer",
+    "principales" : 12,
+    "zonas" : 12
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "globos.svg",
+    "categoria" : "fiestas",
+    "id" : "globos",
+    "movimiento" : "volar",
+    "principales" : 6,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1000,
+    "archivo" : "regalo.svg",
+    "categoria" : "fiestas",
+    "id" : "regalo",
+    "movimiento" : "latir",
+    "principales" : 12,
+    "zonas" : 12
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1150,
+    "archivo" : "camino-bajar.svg",
+    "categoria" : "caminos",
+    "id" : "camino:bajar",
+    "movimiento" : "mecer",
+    "principales" : 1,
+    "zonas" : 12
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1150,
+    "archivo" : "camino-lado.svg",
+    "categoria" : "caminos",
+    "id" : "camino:lado",
+    "movimiento" : "mecer",
+    "principales" : 1,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1150,
+    "archivo" : "camino-ondas.svg",
+    "categoria" : "caminos",
+    "id" : "camino:ondas",
+    "movimiento" : "mecer",
+    "principales" : 1,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1150,
+    "archivo" : "camino-zigzag.svg",
+    "categoria" : "caminos",
+    "id" : "camino:zigzag",
+    "movimiento" : "mecer",
+    "principales" : 1,
+    "zonas" : 9
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1150,
+    "archivo" : "camino-arcos.svg",
+    "categoria" : "caminos",
+    "id" : "camino:arcos",
+    "movimiento" : "mecer",
+    "principales" : 1,
+    "zonas" : 6
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1150,
+    "archivo" : "camino-circulo.svg",
+    "categoria" : "caminos",
+    "id" : "camino:circulo",
+    "movimiento" : "mecer",
+    "principales" : 1,
+    "zonas" : 10
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1150,
+    "archivo" : "camino-espiral.svg",
+    "categoria" : "caminos",
+    "id" : "camino:espiral",
+    "movimiento" : "mecer",
+    "principales" : 1,
+    "zonas" : 5
+  },
+  {
+    "alto" : 1000,
+    "ancho" : 1150,
+    "archivo" : "camino-escalera.svg",
+    "categoria" : "caminos",
+    "id" : "camino:escalera",
+    "movimiento" : "mecer",
+    "principales" : 1,
+    "zonas" : 8
+  }
+]
